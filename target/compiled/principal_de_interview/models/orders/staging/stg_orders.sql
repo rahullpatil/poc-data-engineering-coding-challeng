@@ -1,0 +1,11 @@
+
+
+SELECT
+    order_id
+    , merchant_id
+    , customer_id
+    , order_status
+    , is_test
+    , CAST(ordered_at AS timestamp) AS ordered_at
+    , CAST(paid_at AS timestamp) AS paid_at
+FROM "warehouse"."main_orders_base"."base_orders"
